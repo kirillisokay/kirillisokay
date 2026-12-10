@@ -4,7 +4,7 @@
 
 I’m Kyrylo, a full-stack developer with five years of commercial web development experience. I build features and API integrations with Laravel and Vue, and I’ve modernized a React and TypeScript dashboard.
 
-**Stack:** PHP, Laravel, Vue.js, Inertia.js, React, TypeScript, MySQL, PostgreSQL.
+**Stack:** PHP, Ruby, Laravel, Ruby on Rails, Vue.js, Inertia.js, React, TypeScript, MySQL, PostgreSQL.
 
 I’m currently building GlamGrid, a mobile-first booking app for beauty professionals, with Rails 8 and Hotwire.
 
