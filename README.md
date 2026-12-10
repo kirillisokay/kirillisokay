@@ -1,11 +1,13 @@
-# 👤 About Me
+![never stop exploring](assets/banner.svg)
 
-Hey there!
+## About me
 
-## 👨‍💻 Tech Stack
+I’m Kyrylo, a full-stack developer with five years of commercial web development experience. I build features and API integrations with Laravel and Vue, and I’ve modernized a React and TypeScript dashboard.
 
-### 👾 Languages
+**Stack:** PHP, Laravel, Vue.js, Inertia.js, React, TypeScript, MySQL, PostgreSQL.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Ruby](https://img.shields.io/badge/Ruby-%23323330.svg?style=for-the-badge&logo=Ruby&logoColor=CC342D)
+I’m currently building GlamGrid, a mobile-first booking app for beauty professionals, with Rails 8 and Hotwire.
+
+## GitHub activity
+
+[![Public GitHub activity: public repositories, stars and pull requests](assets/github-stats.svg)](https://github.com/kirillisokay?tab=overview)
